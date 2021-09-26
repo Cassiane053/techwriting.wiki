@@ -2,10 +2,10 @@
 O Family Search é um site criado pela Igreja de Jesus Cristo dos Santos dos Últimos Dias, com o objetivo de servir de ambiente de pesquisa genealógica, oferecendo bilhões de documentos e imagens por todo o mundo.
 
 ## Tópicos abordados:
-* Como criar uma árvore genealógica
-* Como realizar pesquisa por pessoa específica
-* Como pesquisar um documento
-* Como pesquisar em uma coleção
+1. [Como criar uma árvore genealógica](#Como-criar-uma-árvore-genealógica)
+2. [Como realizar pesquisa por pessoa específica](#Como-realizar-pesquisa-por-pessoa-específica)
+3. [Como pesquisar um documento](#Como-pesquisar-um-documento)
+4. [Como pesquisar em uma coleção](#Como-pesquisar- em-uma-coleção)
 
 # Como criar uma árvore genealógica
 O Family Search possibilita a criação de uma árvore genealógica para cada usuário inscrito, de forma gratuita.
