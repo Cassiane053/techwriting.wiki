@@ -38,3 +38,15 @@ O Family Search possibilita a criação de uma árvore genealógica para cada us
 
 # Como pesquisar um documento
 # Como pesquisar em uma coleção
+
+Tabela de informações gerais
+| Opções oferecidas | Descrição |
+--- | ---
+| Árvore | Mostra a árvore criada pelo usuário administrador da conta |
+| Pesquisar registros históricos | Busca por documentos indexados no Family Search ou disponíveis em outras fontes |
+| Procurar pessoa | Possibilita a busca por uma pessoa falecida, presente em árvores de usuários do Family Search |
+| Parentes ao meu redor | Possibilita a busca por usuários logados no Family Search, próximos a você |
+| Mapear meus antepassados | Mostra no mapa os pins de localizações presentes em sua árvore (como local de nascimento e residência) |
+| Mensagens | Mostra as mensagens trocadas entre o usuário e outras pessoas do Family Search |
+| Recordações | Mostra as imagens anexadas em sua árvore |
+
