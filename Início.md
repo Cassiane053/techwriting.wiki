@@ -1,0 +1,40 @@
+# Conhecendo o ambiente do Family Search
+O Family Search é um site criado pela Igreja de Jesus Cristo dos Santos dos Últimos Dias, com o objetivo de servir de ambiente de pesquisa genealógica, oferecendo bilhões de documentos e imagens por todo o mundo.
+
+## Tópicos abordados:
+* Como criar uma árvore genealógica
+* Como realizar pesquisa por pessoa específica
+* Como pesquisar um documento
+* Como pesquisar em uma coleção
+
+# Como criar uma árvore genealógica
+O Family Search possibilita a criação de uma árvore genealógica para cada usuário inscrito, de forma gratuita.
+## Para iniciar sua árvore, siga os passos abaixo:
+1. Na página inicial, selecione "Family Tree" e em seguida, "Tree".
+
+![imagem1](file:///C:/Users/cassi/Desktop/1.png)
+
+2. Selecione "Get Started!" e veja as primeiras opções de campos a preencher:
+
+![imagem 2](file:///C:/Users/cassi/Desktop/2.png)
+
+3. Preencha os campos, conforme as suas informações (Nome, data de nascimento, sexo, etc.)
+
+4. Após criar a sua "pessoa", crie a de seus pais assim por diante (avós, bisavós, trisavós)
+- Importante ressaltar que as informações (vivo / falecido) devem ser preenchidas, pois não é possível que outros usuários enxerguem seus antepassados se eles não forem falecidos. Pessoas vivas não podem ter seus dados acessados por outros usuários, além do criador da árvore.
+
+# Como realizar pesquisa por pessoa específica
+1. No menu "Search", selecione a opção "Family Tree".
+
+![imagem 4](file:///C:/Users/cassi/Desktop/4.png)
+
+2. Preencha as informações, de acordo com o que sabe. Opções de preenchimento por **nome**, **acontecimentos** e **relacionamentos**.
+
+![imagem 4](file:///C:/Users/cassi/Desktop/4.png)
+
+3. Analise cada resultado apresentado, para encontrar seu antepassado.
+
+![imagem 6](file:///C:/Users/cassi/Desktop/6.png)
+
+# Como pesquisar um documento
+# Como pesquisar em uma coleção
