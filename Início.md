@@ -53,3 +53,5 @@ Tabela de informações gerais
 | Mensagens | Mostra as mensagens trocadas entre o usuário e outras pessoas do Family Search |
 | Recordações | Mostra as imagens anexadas em sua árvore |
 
+## Dúvidas
+Enviar e-mail para [email@mail.com.br](mailto:email@mail.com.br)
