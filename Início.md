@@ -56,7 +56,8 @@ Selecione a coleção pertinente e então novos campos serão carregados.
 
 Preencha os campos com as informações desejadas (como período de datas ou local).
 
-Tabela de informações gerais
+
+##Tabela de informações gerais
 | Opções oferecidas | Descrição |
 --- | ---
 | Árvore | Mostra a árvore criada pelo usuário administrador da conta |
