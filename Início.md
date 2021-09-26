@@ -14,14 +14,17 @@ O Family Search possibilita a criação de uma árvore genealógica para cada us
 
 ![imagem1](https://github.com/Cassiane053/techwriting/blob/main/1.png)
 
+
 2. Selecione "Get Started!" e veja as primeiras opções de campos a preencher:
 
 ![imagem 2](https://github.com/Cassiane053/techwriting/blob/main/2.png)
+
 
 3. Preencha os campos, conforme as suas informações (Nome, data de nascimento, sexo, etc.)
 
 4. Após criar a sua "pessoa", crie a de seus pais assim por diante (avós, bisavós, trisavós)
 - Importante ressaltar que as informações (vivo / falecido) devem ser preenchidas, pois não é possível que outros usuários enxerguem seus antepassados se eles não forem falecidos. Pessoas vivas não podem ter seus dados acessados por outros usuários, além do criador da árvore.
+
 
 # Como realizar pesquisa por pessoa específica
 1. No menu "Search", selecione a opção "Family Tree".
