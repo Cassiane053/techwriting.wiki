@@ -12,11 +12,11 @@ O Family Search possibilita a criação de uma árvore genealógica para cada us
 ## Para iniciar sua árvore, siga os passos abaixo:
 1. Na página inicial, selecione "Family Tree" e em seguida, "Tree".
 
-![imagem1](file:///C:/Users/cassi/Desktop/1.png)
+![imagem1](https://github.com/Cassiane053/techwriting/blob/main/1.png)
 
 2. Selecione "Get Started!" e veja as primeiras opções de campos a preencher:
 
-![imagem 2](file:///C:/Users/cassi/Desktop/2.png)
+![imagem 2](https://github.com/Cassiane053/techwriting/blob/main/2.png)
 
 3. Preencha os campos, conforme as suas informações (Nome, data de nascimento, sexo, etc.)
 
@@ -26,15 +26,15 @@ O Family Search possibilita a criação de uma árvore genealógica para cada us
 # Como realizar pesquisa por pessoa específica
 1. No menu "Search", selecione a opção "Family Tree".
 
-![imagem 4](file:///C:/Users/cassi/Desktop/4.png)
+![imagem 4](https://github.com/Cassiane053/techwriting/blob/main/4.png)
 
 2. Preencha as informações, de acordo com o que sabe. Opções de preenchimento por **nome**, **acontecimentos** e **relacionamentos**.
 
-![imagem 4](file:///C:/Users/cassi/Desktop/4.png)
+![imagem 5](https://github.com/Cassiane053/techwriting/blob/main/5.png)
 
 3. Analise cada resultado apresentado, para encontrar seu antepassado.
 
-![imagem 6](file:///C:/Users/cassi/Desktop/6.png)
+![imagem 6](https://github.com/Cassiane053/techwriting/blob/main/6.png)
 
 # Como pesquisar um documento
 # Como pesquisar em uma coleção
