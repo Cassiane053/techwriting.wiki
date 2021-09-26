@@ -40,7 +40,21 @@ O Family Search possibilita a criação de uma árvore genealógica para cada us
 ![imagem 6](https://github.com/Cassiane053/techwriting/blob/main/6.png)
 
 # Como pesquisar um documento
+Para realizar uma pesquisa por um documento, no menu principal, selecione a opção "Pesquisar Registros Históricos" e preencha com o maior número de informações que tiver, como **nome** e **sobrenome**, **evento** (casamento, batismo), **região**, etc. Clique em "Pesquisa".
+
+Observe atentamente os resultados e selecione o que parecer mais correto.
+
+Ao clicar em um resultado, compare as informações e a imagem anexada (se disponível).
+Se for compatível, clique em "Analisar e anexar um registro", para adicionar este documento à sua árvore (selecionando a pessoa que quer atrelar).
+
+
 # Como pesquisar em uma coleção
+Para realizar uma pesquisa de coleção de arquivos, no menu principal, selecione a opção "Pesquisar Registros Históricos" e em seguida role a página até a seção "Procurar uma coleção".
+
+Em "Título da coleção", digite o texto desejado (exemplo: Cartões de Imigração). Uma lista de sugestões de coleções aparecerá.
+Selecione a coleção pertinente e então novos campos serão carregados.
+
+Preencha os campos com as informações desejadas (como período de datas ou local).
 
 Tabela de informações gerais
 | Opções oferecidas | Descrição |
