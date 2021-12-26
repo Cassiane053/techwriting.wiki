@@ -28,14 +28,14 @@ Para que um processo seja automatizado, é necessário conhecer como ele é real
 O Documento de Definição de Processo (PDD) mostra o fluxo/diagrama de alto nível do processo manual, de forma macro, sem muitos detalhamentos.
 
 Exemplo de PDD:
-![Exemplo de PDD](pdd exemplo.png)
+![Exemplo de PDD](https://github.com/Cassiane053/techwriting/blob/ac16a7c01875bf7ccbc65a8a0461f1669959a0d4/pdd%20exemplo.png)
 
 # Desenhe o processo automatizado - SDD
 Com o PDD definido, já é possível planejar como a automação deve ocorrer e então desenhar todos os caminhos e decisões que a automação deve realizar.
 Este novo diagrama é chamado Documento de Design de Solução (SDD) e é destinado aos desenvolvedores, testadores e facilita em sua manutenção futura.
 
 Exemplo de SDD:
-![Exemplo de SDD](sdd exemplo.png)
+![Exemplo de SDD](https://github.com/Cassiane053/techwriting/blob/ac16a7c01875bf7ccbc65a8a0461f1669959a0d4/sdd%20exemplo.png)
 
 # Realize testes em homologação
 Quando o PDD e o SDD forem aprovados pela área e o desenvolvimento estiver pronto, faça testes e envios em um ambiente de homologação, para que não haja perigo de envios ou mudanças permanentes em base de dados ou movimentações financeiras, que podem acarretar em multas ou outras dores de cabeça em sua empresa.
