@@ -1,4 +1,4 @@
-# Conhecendo o que é automação
+# Conhecendo a automação
 A automação, segundo a Oxford Languages, é um sistema em que os processos operacionais são controlados e executados por meio de dispositivos mecânicos ou eletrônicos, substituindo o trabalho humano.
 
 ## Tópicos abordados:
