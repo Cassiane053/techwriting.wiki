@@ -1,6 +1,7 @@
 # Sobre como criar uma conta
 
-Siga as instruções abaixo para criar uma conta no Enjoei:
+A plataforma Enjoei disponibiliza algumas opções distintas para criação de conta.
+Siga as instruções abaixo para começar a desapegar!
 
 ## Criação de conta via Facebook:
 
