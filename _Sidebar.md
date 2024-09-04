@@ -7,4 +7,5 @@
   * [Boas Práticas de Automação](https://github.com/Cassiane053/techwriting/wiki/Boas-pr%C3%A1ticas-de-Automa%C3%A7%C3%A3o)
 * Glossários
   * [Glossário dos Dorameiros](https://github.com/Cassiane053/techwriting/wiki/Gloss%C3%A1rio-dos-Dorameiros)
+  * [Glossário de Automação](https://github.com/Cassiane053/techwriting/wiki/Gloss%C3%A1rio-de-Automa%C3%A7%C3%A3o)
 
