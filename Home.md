@@ -1,4 +1,4 @@
-# Bem-vindo ao meu Portfólio de Escrita Técnica!
+# Technical Writing
 
 Aqui estarei compartilhando um pouco dos meus trabalhos como Technical Writer (TW).
 Sou entusiasta da transformação de informações complexas em conteúdos claros e acessíveis para diferentes públicos.
