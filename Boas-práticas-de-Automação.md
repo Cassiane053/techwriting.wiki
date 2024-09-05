@@ -28,14 +28,14 @@ Para que um processo seja automatizado, é necessário conhecer como ele é real
 O Documento de Definição de Processo (PDD) mostra o fluxo/diagrama de alto nível do processo manual, de forma macro, sem muitos detalhamentos.
 
 Exemplo de PDD:
-![Exemplo de PDD](https://github.com/Cassiane053/techwriting/blob/ac16a7c01875bf7ccbc65a8a0461f1669959a0d4/pdd%20exemplo.png)
+![PDD](https://private-user-images.githubusercontent.com/36904667/364975400-5c009ac1-5617-44d3-8e2d-a41a78f9173b.png?jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3MjU1NzcxMzAsIm5iZiI6MTcyNTU3NjgzMCwicGF0aCI6Ii8zNjkwNDY2Ny8zNjQ5NzU0MDAtNWMwMDlhYzEtNTYxNy00NGQzLThlMmQtYTQxYTc4ZjkxNzNiLnBuZz9YLUFtei1BbGdvcml0aG09QVdTNC1ITUFDLVNIQTI1NiZYLUFtei1DcmVkZW50aWFsPUFLSUFWQ09EWUxTQTUzUFFLNFpBJTJGMjAyNDA5MDUlMkZ1cy1lYXN0LTElMkZzMyUyRmF3czRfcmVxdWVzdCZYLUFtei1EYXRlPTIwMjQwOTA1VDIyNTM1MFomWC1BbXotRXhwaXJlcz0zMDAmWC1BbXotU2lnbmF0dXJlPTU4MDM3ZTM2MjI3ZTQ4OTc1NTMxYmI5NDI0ODEzYjAwZGY0MDZlMDQ3NDZkYjlkMDNkZTkzM2ZjM2ZkYzlhMjMmWC1BbXotU2lnbmVkSGVhZGVycz1ob3N0JmFjdG9yX2lkPTAma2V5X2lkPTAmcmVwb19pZD0wIn0.lFCvhFylUZ6pxyY4QUyBxKigqpgmLFpBi5MNTinkmzI)
 
 # Desenhe o processo automatizado - SDD
 Com o PDD definido, já é possível planejar como a automação deve ocorrer e então desenhar todos os caminhos e decisões que a automação deve realizar.
 Este novo diagrama é chamado Documento de Design de Solução (SDD) e é destinado aos desenvolvedores, testadores e facilita em sua manutenção futura.
 
 Exemplo de SDD:
-![Exemplo de SDD](https://github.com/Cassiane053/techwriting/blob/ac16a7c01875bf7ccbc65a8a0461f1669959a0d4/sdd%20exemplo.png)
+![SDD](https://private-user-images.githubusercontent.com/36904667/364975476-4af41111-cc7e-4171-86df-bae98de2c066.png?jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3MjU1NzcwOTQsIm5iZiI6MTcyNTU3Njc5NCwicGF0aCI6Ii8zNjkwNDY2Ny8zNjQ5NzU0NzYtNGFmNDExMTEtY2M3ZS00MTcxLTg2ZGYtYmFlOThkZTJjMDY2LnBuZz9YLUFtei1BbGdvcml0aG09QVdTNC1ITUFDLVNIQTI1NiZYLUFtei1DcmVkZW50aWFsPUFLSUFWQ09EWUxTQTUzUFFLNFpBJTJGMjAyNDA5MDUlMkZ1cy1lYXN0LTElMkZzMyUyRmF3czRfcmVxdWVzdCZYLUFtei1EYXRlPTIwMjQwOTA1VDIyNTMxNFomWC1BbXotRXhwaXJlcz0zMDAmWC1BbXotU2lnbmF0dXJlPTE1N2Q5MmFhOTE1ZDk2MWMzZjc4YzE3M2IwZTY5NmE5ZjY0ZDhmMDU4YzE0YjUyYjZkZGMwYTY2NThkMmY0OTkmWC1BbXotU2lnbmVkSGVhZGVycz1ob3N0JmFjdG9yX2lkPTAma2V5X2lkPTAmcmVwb19pZD0wIn0.AhAlo6mD7SmqwPEgytbOGOAW_vmxuLfXxhzg18QAwV0)
 
 # Realize testes em homologação
 Quando o PDD e o SDD forem aprovados pela área e o desenvolvimento estiver pronto, faça testes e envios em um ambiente de homologação, para que não haja perigo de envios ou mudanças permanentes em base de dados ou movimentações financeiras, que podem acarretar em multas ou outras dores de cabeça em sua empresa.
