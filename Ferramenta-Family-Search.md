@@ -26,6 +26,8 @@ O Family Search possibilita a criação de uma árvore genealógica para cada us
 - Importante ressaltar que as informações (vivo / falecido) devem ser preenchidas, pois não é possível que outros usuários enxerguem seus antepassados se eles não forem falecidos. Pessoas vivas não podem ter seus dados acessados por outros usuários, além do criador da árvore.
 
 
+***
+
 # Como realizar pesquisa por pessoa específica
 1. No menu "Search", selecione a opção "Family Tree".
 
@@ -39,6 +41,9 @@ O Family Search possibilita a criação de uma árvore genealógica para cada us
 
 ![Resultado](https://private-user-images.githubusercontent.com/36904667/364976848-09a2cda1-2b26-434c-b73b-2096fa59d3ee.png?jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3MjU1Nzc2NTgsIm5iZiI6MTcyNTU3NzM1OCwicGF0aCI6Ii8zNjkwNDY2Ny8zNjQ5NzY4NDgtMDlhMmNkYTEtMmIyNi00MzRjLWI3M2ItMjA5NmZhNTlkM2VlLnBuZz9YLUFtei1BbGdvcml0aG09QVdTNC1ITUFDLVNIQTI1NiZYLUFtei1DcmVkZW50aWFsPUFLSUFWQ09EWUxTQTUzUFFLNFpBJTJGMjAyNDA5MDUlMkZ1cy1lYXN0LTElMkZzMyUyRmF3czRfcmVxdWVzdCZYLUFtei1EYXRlPTIwMjQwOTA1VDIzMDIzOFomWC1BbXotRXhwaXJlcz0zMDAmWC1BbXotU2lnbmF0dXJlPTVlYTcwMjc1NTJkNjkyZDI2NjFkM2U0NDBkY2ZmNjYzODZjOGY5N2QxOTg0N2ZjZjhmZmI5OTBmOTQ5ZWZkYTEmWC1BbXotU2lnbmVkSGVhZGVycz1ob3N0JmFjdG9yX2lkPTAma2V5X2lkPTAmcmVwb19pZD0wIn0.SX8huHGT_lFEqIfIaWjoc3jIP6fxipKmHc3JBlg-R54)
 
+
+***
+
 # Como pesquisar um documento
 Para realizar uma pesquisa por um documento, no menu principal, selecione a opção "Pesquisar Registros Históricos" e preencha com o maior número de informações que tiver, como **nome** e **sobrenome**, **evento** (casamento, batismo), **região**, etc. Clique em "Pesquisa".
 
@@ -47,6 +52,8 @@ Observe atentamente os resultados e selecione o que parecer mais correto.
 Ao clicar em um resultado, compare as informações e a imagem anexada (se disponível).
 Se for compatível, clique em "Analisar e anexar um registro", para adicionar este documento à sua árvore (selecionando a pessoa que quer atrelar).
 
+
+***
 
 # Como pesquisar em uma coleção
 Para realizar uma pesquisa de coleção de arquivos, no menu principal, selecione a opção "Pesquisar Registros Históricos" e em seguida role a página até a seção "Procurar uma coleção".
