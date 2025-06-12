@@ -1,6 +1,6 @@
-# 📘 TaskFlow API
+# Objetivo
 
-A TaskFlow é uma API RESTful para gerenciamento de tarefas e organização pessoal.
+A TaskFlow é uma API RESTful, com o objetivo de otimizar o gerenciamento de tarefas e organização pessoal.
 
 **Base URL:** `https://api.taskflowapp.com/v1`
 
