@@ -1,4 +1,5 @@
 * Documentações de API
+  * [SMSFlix](https://github.com/Cassiane053/techwriting/wiki/SMSFlix-API)
   * [TaskFlow API](https://github.com/Cassiane053/techwriting/wiki/TaskFlow-API)
 * Documentações de Software
 * Manuais do Usuário
