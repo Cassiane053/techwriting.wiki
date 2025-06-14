@@ -201,6 +201,4 @@ Marca a notificação como lida.
 }
 ```
 
----
 
-Se quiser, posso gerar essa documentação também no formato OpenAPI/Swagger (`.yaml` ou `.json`) ou exportar em PDF. Deseja isso também?
