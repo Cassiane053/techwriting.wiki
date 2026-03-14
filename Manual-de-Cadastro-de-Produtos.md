@@ -76,6 +76,8 @@ Atualizar valor combos | Atualiza combos automaticamente
 </div></div><!--EndFragment-->
 <!--EndFragment-->
 
-</li></ul></body></html><!--EndFragment-->
+</li></ul><!--EndFragment-->
+<hr>
+Observação: Esta documentação foi elaborada com base em materiais reais utilizados em uma base de conhecimento corporativa interna.
 </body>
 </html>
