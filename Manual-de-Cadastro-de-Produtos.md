@@ -78,6 +78,6 @@ Atualizar valor combos | Atualiza combos automaticamente
 
 </li></ul><!--EndFragment-->
 <hr>
-Observação: Esta documentação foi elaborada com base em materiais reais utilizados em uma base de conhecimento corporativa interna.
+Observação: esta documentação foi elaborada com base em materiais reais utilizados em uma base de conhecimento corporativa interna.
 </body>
 </html>
