@@ -2,6 +2,7 @@
   * [SMSFlix](https://github.com/Cassiane053/techwriting/wiki/SMSFlix-API)
   * [TaskFlow API](https://github.com/Cassiane053/techwriting/wiki/TaskFlow-API)
 * Documentações de Software
+  * [Manual de Cadastro de Produtos](https://github.com/Cassiane053/techwriting/wiki/Manual-de-Cadastro-de-Produtos)
 * Manuais do Usuário
   * [Enjoei.com - Como Criar Uma Conta](https://github.com/Cassiane053/techwriting/wiki/Enjoei.com-%E2%80%90-Sobre-como-criar-uma-conta)
   * [iCasei.com.br - Como Confirmar Presença Em Um Evento](https://github.com/Cassiane053/techwriting/wiki/icasei.com.br-%E2%80%90-Como-confirmar-presen%C3%A7a-em-um-evento)
