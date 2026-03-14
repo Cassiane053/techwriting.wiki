@@ -33,7 +33,8 @@
 
 <br><h1>Tela “Produtos”</h1>
 <p>Exibida ao clicar em <strong>Adicionar</strong>. Permite incluir um produto de forma <strong>intuitiva e organizada</strong>.</p>
-![Tela de Cadastro](https://github.com/Cassiane053/Imagens/blob/main/tela%20de%20cadastro.png?raw=true)
+<img width="600" height="450" alt="tela de cadastro" src="https://github.com/user-attachments/assets/d27a4993-8d08-4699-b683-dc6d19d2795a" />
+
 
 <br><h1>Aba Principal</h1>
 <p>Reúne as <strong>informações gerais do produto</strong>.</p>
